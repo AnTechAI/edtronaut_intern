@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+openai
+langgraph
+langchain-core
+faiss-cpu
+python-dotenv
+pydantic
+sentence-transformers
+numpy
+google-generativeai
